@@ -1,6 +1,6 @@
 # DecodeJava
 
-A comprehensive Java learning repository demonstrating modern Java features including lambda expressions, functional interfaces, streams, optionals, method references, exception handling, and multithreading.
+A comprehensive Java learning repository demonstrating object-oriented programming and modern Java features including lambda expressions, functional interfaces, streams, optionals, method references, exception handling, and multithreading.
 
 ## 📋 Table of Contents
 
@@ -15,7 +15,7 @@ A comprehensive Java learning repository demonstrating modern Java features incl
 
 ## 🔍 Overview
 
-DecodeJava is an educational project that showcases various Java 8+ features with practical examples and demonstrations. This repository serves as a comprehensive learning resource for developers looking to understand functional programming concepts, exception handling mechanisms, and multithreading patterns in Java.
+DecodeJava is an educational project that showcases object-oriented programming and Java 8+ features with practical examples and demonstrations. This repository serves as a comprehensive learning resource for developers looking to understand classes and objects, functional programming concepts, exception handling mechanisms, and multithreading patterns in Java.
 
 ## ✨ Features
 
@@ -27,6 +27,7 @@ DecodeJava is an educational project that showcases various Java 8+ features wit
 - **Comparators**: Custom sorting with Comparable and Comparator interfaces
 - **Exception Handling**: Try-catch, custom exceptions, try-with-resources, and exception hierarchy
 - **Multithreading**: Thread creation, synchronization, executors, locks, and producer-consumer patterns
+- **Object-oriented programming**: classes and objects, encapsulation, inheritance, polymorphism, abstraction, interfaces, composition, and access control
 
 ## 📁 Project Structure
 
@@ -93,6 +94,22 @@ DecodeJava/
 │   │       ├── Company.java                # Shared resource
 │   │       ├── Producer.java               # Producer thread
 │   │       └── Consumer.java               # Consumer thread
+│   ├── oops/                               # Object-oriented programming
+│   │   ├── classobject/                    # Class and object
+│   │   ├── constructors/                   # Constructor chaining
+│   │   ├── encapsulation/                  # Private state and validation
+│   │   ├── staticfinal/                    # static and final
+│   │   ├── inheritance/                    # extends and super
+│   │   ├── polymorphism/                   # Overloading and overriding
+│   │   ├── abstraction/                    # Abstract class
+│   │   ├── interfaces/                     # Interface, default, and static methods
+│   │   ├── objectcontract/                 # equals, hashCode, and toString
+│   │   ├── composition/                    # HAS-A
+│   │   ├── initialization/                 # Static and instance init order
+│   │   ├── access/                         # public, protected, package, private
+│   │   ├── nested/                         # Inner and nested classes
+│   │   ├── enums/                          # Enum types
+│   │   └── modern/                         # Records and sealed types (JDK 21)
 │   ├── optional/                           # Optional class usage
 │   │   └── OptionalDemo.java
 │   ├── ref/                                # Method references
@@ -181,7 +198,27 @@ DecodeJava/
 - **Custom Exceptions**: Creating and using custom exception classes
 - **Exception Hierarchy**: Complete Java exception hierarchy diagram
 
-### 8. Multithreading (`multithreading/`)
+### 8. Object-oriented programming (`oops/`)
+
+Each runnable `*Demo` class has its own `main`. Run them in this order:
+
+- **Class and object** (`classobject/`): separate objects do not share fields
+- **Constructors** (`constructors/`): overloading and `this(...)` chaining
+- **Encapsulation** (`encapsulation/`): private state changed only through validated methods
+- **static and final** (`staticfinal/`): shared state, one-time static block, final method, final class
+- **Inheritance** (`inheritance/`): `extends`, `super(...)`, inherited method, override
+- **Polymorphism** (`polymorphism/`): overload resolved by the compiler, override resolved by the object, then `instanceof` and a downcast
+- **Abstraction** (`abstraction/`): abstract class with shared state and an abstract method
+- **Interfaces** (`interfaces/`): programming to an interface, then two interfaces with default and static methods
+- **Object contract** (`objectcontract/`): `toString`, `equals`, and `hashCode` with a `HashSet`
+- **Composition** (`composition/`): an object contains another object instead of extending it
+- **Initialization** (`initialization/`): static blocks, instance blocks, and constructor order
+- **Access** (`access/`): the same members seen from the same package, a subclass, and an unrelated class
+- **Nested classes** (`nested/`): member, static nested, local, and anonymous classes
+- **Enums** (`enums/`): constants, fields, `values`, and `valueOf`
+- **Modern** (`modern/`): records and sealed types. This folder needs JDK 21
+
+### 9. Multithreading (`multithreading/`)
 
 #### Basic Threading
 - Thread creation by extending Thread class
